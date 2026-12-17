@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 234" width="832" height="468" role="img" aria-label="BAUNTEK 2026 · Unity ile Oyun Geliştirme">
+<title>BAUNTEK 2026 · Unity ile Oyun Geliştirme</title>
+<rect x="0" y="0" width="416" height="234" fill="#101d52"/><path fill="#293c81" d="M336 35h60v5h-60ZM353 30h31v6h-31ZM365 25h12v7h-12ZM373 38h36v3h-36ZM252 127h82v5h-82ZM242 131h64v3h-64ZM275 121h29v7h-29ZM280 117h12v6h-12Z"/><path fill="#958ad8" d="M226 18h2v2h-2ZM299 49h3v3h-3ZM254 66h2v2h-2ZM386 87h3v3h-3ZM104 27h3v3h-3ZM294 96h6v2h-6ZM296 94h2v6h-2ZM344 109h7v3h-7ZM346 107h3v7h-3ZM369 62h3v3h-3ZM375 128h3v3h-3Z"/><rect x="0" y="0" width="416" height="5" fill="#25336c"/><rect x="362" y="0" width="18" height="5" fill="#ff7792"/><rect x="380" y="0" width="18" height="5" fill="#6fe3b6"/><rect x="398" y="0" width="18" height="5" fill="#ffd23f"/><path fill="#ffd23f" d="M24 28h10v10h-10Z"/><path fill="#89efbb" d="M34 28h10v10h-10Z"/><path fill="#b9a2ff" d="M44 28h10v10h-10Z"/><text x="25" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffd23f" letter-spacing="1.3">BAUNTEK 2026</text>
+<text x="23" y="113" font-family="Segoe UI, Arial, sans-serif" font-size="39" font-weight="700" fill="#fff8e5" letter-spacing="-1">Unity ile Oyun</text>
+<text x="23" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="39" font-weight="700" fill="#fff8e5" letter-spacing="-1">Geliştirme</text>
+<g shape-rendering="crispEdges">
+<path fill="#4f3d84" d="M248 184H300V175H344V180H364V165H410V236H248Z"/><path fill="#211e4b" d="M0 205H40V199H60V192H75V197H128V201H150V191H191V188H208V181H253V189H289V174H336V204H395V177H416V235H0Z"/><path fill="#327e92" d="M0 196h36v4h-36ZM24 191h42v6h-42ZM156 186h54v4h-54ZM201 179h38v6h-38ZM283 170h51v6h-51ZM360 162h59v8h-59Z"/><path fill="#6fe3b6" d="M0 195h28v3h-28ZM25 190h41v3h-41ZM157 185h53v3h-53ZM201 177h38v4h-38ZM283 168h51v4h-51ZM359 160h61v4h-61ZM370 155h5v5h-5ZM385 156h4v4h-4Z"/><path fill="#483770" d="M26 203h11v9h-11ZM7 217h10v10h-10ZM189 195h8v7h-8ZM206 193h10v8h-10ZM310 185h14v10h-14ZM282 200h18v8h-18ZM394 188h8v12h-8Z"/><g transform="translate(288 138) scale(3)">
+<path fill="#fff5d0" d="M3 0h2v1h-2ZM8 0h2v1h-2ZM3 1h2v1h-2ZM8 1h2v1h-2ZM3 2h2v1h-2ZM8 2h2v1h-2ZM2 3h9v1h-9ZM2 4h7v1h-7ZM10 4h1v1h-1ZM2 5h9v1h-9ZM0 7h9v1h-9ZM0 8h9v1h-9ZM2 9h2v1h-2ZM7 9h2v1h-2Z"/><path fill="#251d4a" d="M9 4h1v1h-1Z"/><path fill="#ff7768" d="M2 6h8v1h-8Z"/>
+</g>
+<g transform="translate(334 80)">
+<path fill="#e77d42" d="M0 -10L8 0 0 11 -8 0Z"/><path fill="#ffd23f" d="M0 -10L6 -1 0 7 -6 -1Z"/><rect x="-2" y="-6" width="3" height="7" fill="#fff4ad"/>
+</g>
+<g transform="translate(359 72)">
+<path fill="#e77d42" d="M0 -10L8 0 0 11 -8 0Z"/><path fill="#ffd23f" d="M0 -10L6 -1 0 7 -6 -1Z"/><rect x="-2" y="-6" width="3" height="7" fill="#fff4ad"/>
+</g>
+<g transform="translate(384 80)">
+<path fill="#e77d42" d="M0 -10L8 0 0 11 -8 0Z"/><path fill="#ffd23f" d="M0 -10L6 -1 0 7 -6 -1Z"/><rect x="-2" y="-6" width="3" height="7" fill="#fff4ad"/>
+</g>
+
+</g>
+
+</svg>

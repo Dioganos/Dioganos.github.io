@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 40" shape-rendering="crispEdges">
+ <title>Wrapper</title>
+ <path fill="#101120" d="M9 35h31v2H9z"/>
+ <path fill="#71679f" d="M2 7h2V5h29v2h2v21h-2v2H4v-2H2z"/>
+ <path fill="#aba0ec" d="M2 7h2V5h29v2h2v5H2z"/>
+ <path fill="#33345e" d="M4 12h29v16H4zM6 8h2v2H6zm4 0h2v2h-2z"/>
+ <path fill="#41998f" d="M9 13h2v-2h29v2h2v21h-2v2H11v-2H9z"/>
+ <path fill="#84e3ca" d="M9 13h2v-2h29v2h2v5H9z"/>
+ <path fill="#daf8cc" d="M11 11h28v1H11z"/>
+ <path fill="#212140" d="M11 18h29v15H11zm2-4h2v2h-2zm4 0h2v2h-2zm4 0h2v2h-2zm13 0h5v2h-5z"/>
+ <path fill="#ffbb75" d="M15 21h3v2h2v2h2v2h-2v2h-2v2h-3v-2h2v-2h2v-2h-2v-2h-2z"/>
+ <path fill="#f9eed7" d="M24 29h9v2h-9z"/>
+ <path fill="#ffba76" d="M39 2h1v2h2v1h-2v2h-1V5h-2V4h2zM4 32h1v2h2v1H5v2H4v-2H2v-1h2z"/>
+</svg>
